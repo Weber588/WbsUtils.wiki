@@ -3,8 +3,8 @@ Providers are a system of configurable numbers and vectors that often allow for 
 While providers may be a single, static value, the power of providers comes from their ability to be "refreshed", where some event or timing triggers a change in the defined value over time. When a provider is refreshed, it recalculates its value, often based on the previous value. Commonly this is tied to game ticks, so providers will refresh 20 times per second.
 
 There are currently 2 types of providers:
-* [Number Providers](##Number-Providers)
-* [Vector Providers](##Vector-Providers)
+* [Number Providers](#Number-Providers)
+* [Vector Providers](#Vector-Providers)
 
 Both Number Providers and Vector providers offer some [[Generators|Provider Generators#Generators]] and [[Functions|Provider Functions#Functions]] that allow complex patterns or other custom functionality.
 
