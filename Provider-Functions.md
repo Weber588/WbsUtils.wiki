@@ -1,7 +1,5 @@
 Functions don't produce numbers or vectors themselves, but accept Number Providers and Vector Providers as arguments, and does some operation on them.
 
-<details>
-<summary>Click to view functions!</summary>
 ## Shared Functions
 Shared functions are defined on both Number Providers and Vector Providers, but cannot interoperate between them. With addition, for example, you can add numbers together, or vectors together, but you cannot use them interchangeably.
 ### Add
@@ -148,4 +146,3 @@ vector-provider:
     value:
       ...
 ```
-</details>
