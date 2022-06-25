@@ -27,7 +27,7 @@ num-provider:
     max: 10
     period: 200
 ```
-This will start at 5, and slowly move to 10 in a smooth fashion, before slowly moving back to 5 again, and repeating. Notice that we've specified period as 200 - this means it will take 200 refreshes to go from 5 to 10, so you'll start with 5.0025, then 5.005, 5.0075, 5.01, and so on. This may seem like a lot, but if this was used every tick (i.e. 20 times per second), this would take 10 seconds to get from 5 to 10, before jumping back to 5 again.
+This will start at 5, and slowly move to 10 in a linear fashion, before jumping back to 5 again, and repeating. Notice that we've specified period as 200 - this means it will take 200 refreshes to go from 5 to 10, so you'll start with 5.0025, then 5.005, 5.0075, 5.01, and so on. This may seem like small changes, but if this was used every tick (i.e. 20 times per second), this would take 10 seconds to get from 5 to 10, before jumping back to 5 again.
 ## Vector Providers
 A [Vector Provider](https://github.com/Weber588/WbsUtils/blob/master/src/main/java/wbs/utils/util/providers/VectorProvider.java) produces a vector of x, y, z; either as a static value or a generator.
 
