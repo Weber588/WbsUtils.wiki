@@ -29,7 +29,7 @@ The same as a cycle generator, except it goes from `min` to `max` and back again
 **Example:**
 ```yaml
 num-provider:
-  cycle:
+  ping-pong:
     min: 0
     max: 2
     period: 5
@@ -41,7 +41,7 @@ Similar to Ping Pong Generator, except it follows a sine wave rather than a stra
 **Example:**
 ```yaml
 num-provider:
-  cycle:
+  pulse:
     min: 0
     max: 2
     period: 5
